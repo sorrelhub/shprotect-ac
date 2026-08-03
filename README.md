@@ -54,6 +54,12 @@ Start with conservative thresholds and test every detector against your own move
 
 The default configuration keeps direct kicking disabled for the basic score threshold. Enable punitive actions only after testing the experience's legitimate movement and networking behavior.
 
+## Test place
+
+Use the SHProtect test experience for in-game validation:
+
+[Open the test place in Roblox](https://www.roblox.com/share?code=5cf22fa91e3b4642a06c3e2689b92cff&type=ExperienceDetails&stamp=1785773691432)
+
 ## License
 
 No open-source license has been selected yet. Until a license is added, the repository is publicly viewable but the source is not automatically licensed for reuse.
