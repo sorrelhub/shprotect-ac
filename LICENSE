@@ -1,35 +1,122 @@
-SORREL HUB PROPRIETARY USE LICENSE
-SHProtect AntiCheat
+SORREL HUB SOURCE LICENSE
+Version 1.0, August 2026
 
-Copyright (c) 2026 Sorrel Hub (Winner). All rights reserved.
+Copyright (c) 2026 Sorrel Hub.
 
-This license governs the use of SHProtect AntiCheat and all associated source
-code, scripts, and documentation in this repository (the "Software").
+This license applies to SHProtect AntiCheat and to any source code,
+documentation, or other material distributed with SHProtect AntiCheat
+(the "Software"), except for third-party components that are covered by
+their own licenses.
 
-1. PERMISSION (USE ONLY)
-Sorrel Hub grants you a non-exclusive, non-transferable, revocable license to
-download, inspect, and run the Software solely within your own Roblox
-experiences.
+1. PERMISSION
 
-2. RESTRICTIONS
-You may NOT:
-- redistribute, publish, share, or mirror the Software or any modified version
-  or derivative work of it, in whole or in part;
-- create public forks, packages, or mirrors of the Software;
-- sell, sublicense, rent, lease, or otherwise monetize access to the Software
-  itself; or
-- remove copyright notices or claim authorship of the Software.
+Subject to the conditions below, Sorrel Hub grants you a worldwide,
+non-exclusive, royalty-free license, irrevocable except upon termination under
+Section 8, to:
 
-3. OWNERSHIP
-All right, title, and interest in and to the Software, including the SHProtect
-and Sorrel Hub names and source code, remain exclusively with Sorrel Hub
-(Winner).
+- use and run the Software for personal or other non-commercial purposes;
+- copy, modify, adapt, merge, and create derivative works from the Software;
+- reuse individual functions or substantial code sections in another project;
+- fork, rename, rebrand, publish, and redistribute the Software or derivative
+  works in source or executable form; and
+- keep the source code of your modifications or derivative work private.
 
-4. TERMINATION
-Any breach of this license automatically terminates your rights under it, and
-you must cease using and delete all copies of the Software.
+You may apply separate terms to code that you wrote independently, provided
+that your use of SHProtect AntiCheat-derived code continues to comply with
+this license.
 
-5. NO WARRANTY
+2. ATTRIBUTION
+
+Every public distribution of the Software, a derivative work, or a substantial
+portion of the Software must clearly acknowledge Sorrel Hub as the original
+developer.
+
+For a complete copy, fork, or derivative project, you must:
+
+- include a readable copy of this license;
+- retain existing copyright and license notices in any SHProtect AntiCheat
+  source files that you distribute;
+- state "Based on SHProtect AntiCheat, originally developed by Sorrel Hub" in
+  the project's README, public listing, release description, or equivalent
+  documentation; and
+- include a visible Sorrel Hub attribution in the Credits or About section if
+  the distributed project has a user interface.
+
+When copying or adapting an individual function or substantial code section,
+place the following notice next to that code whenever source code is provided
+or made available:
+
+  Based on SHProtect AntiCheat by Sorrel Hub: https://github.com/sorrelhub/shprotect-ac
+
+If the SHProtect AntiCheat-derived source remains private, include the same
+attribution in the public description, documentation, Credits, or About section
+of the project that contains it.
+
+You may rename or rebrand a derivative work. Attribution does not mean that
+Sorrel Hub endorses, maintains, or is affiliated with that derivative work.
+
+3. SOURCE DISCLOSURE
+
+You are not required to publish or disclose the source code of your
+modifications or derivative works. If you choose to distribute source code,
+the attribution requirements in Section 2 apply to the SHProtect
+AntiCheat-derived portions.
+
+4. FREE ACCESS AND MONETIZATION
+
+The Software and derivative works may be distributed for free, provided that
+every user can obtain access without making a payment.
+
+Optional donations and sponsorships are permitted when they do not unlock,
+prioritize, or restrict access to the Software or its features.
+
+You may not:
+
+- sell the Software or a derivative work;
+- sell licenses, access keys, subscriptions, features, or access to the
+  Software or a derivative work;
+- place the Software or SHProtect AntiCheat-derived functionality behind a
+  paid product, paid loader, membership, subscription, or other payment
+  requirement; or
+- offer the Software or a derivative work as a paid service.
+
+Commercial permission outside these terms requires prior written permission
+from Sorrel Hub.
+
+5. TRADEMARKS AND REPRESENTATION
+
+This license does not grant permission to use Sorrel Hub names, logos, or other
+branding except as required for attribution. You may not claim that a fork or
+derivative work is official, endorsed by, maintained by, or affiliated with
+Sorrel Hub without prior written permission.
+
+6. THIRD-PARTY COMPONENTS
+
+Third-party components are not relicensed by this license. You are responsible
+for following the licenses of all third-party components that you use or
+redistribute.
+
+7. NO WARRANTY
+
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL
+SORREL HUB BE LIABLE FOR ANY CLAIM, DAMAGES, BAN, ACCOUNT TERMINATION, OR OTHER
+LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+OR OTHER DEALINGS IN THE SOFTWARE.
+
+8. TERMINATION
+
+Your rights under this license terminate automatically if you violate its
+terms. Upon termination, you must stop distributing the Software and any
+SHProtect AntiCheat-derived material until the violation is corrected. Sections
+concerning attribution, trademarks, warranty, and liability survive
+termination.
+
+9. ADDITIONAL PERMISSION
+
+Any use not permitted by this license requires prior written permission from
+Sorrel Hub.
+
+Contact:
+https://t.me/sorrelhub
