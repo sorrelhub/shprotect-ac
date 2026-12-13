@@ -1,5 +1,7 @@
 # SHProtect AntiCheat
 
+> **Note:** This project is 100% vibe-coded. Licensed under [Sorrel Hub Source License 1.0](./LICENSE).
+
 SHProtect AntiCheat is a server-first anti-cheat foundation for Roblox experiences by Sorrel Hub.
 It combines movement validation, remote-event rate limiting, client watchdog signals, safe-position history, and configurable corrective actions.
 
